@@ -1,0 +1,12 @@
+{
+  "name": "wishmo",
+  "owner": { "name": "TapCanvas Labs, Inc." },
+  "description": "The Wishmo plugin.",
+  "plugins": [
+    {
+      "name": "wishmo",
+      "source": "./",
+      "description": "Build and change your Wishmo Projects with your own Claude."
+    }
+  ]
+}

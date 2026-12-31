@@ -1,0 +1,27 @@
+{
+  "name": "wishmo",
+  "version": "1.0.0",
+  "description": "Build and change your Wishmo Projects with your own ChatGPT. Hand a Project over in Wishmo, and ChatGPT writes it, checks it and puts it in.",
+  "author": { "name": "TapCanvas Labs, Inc.", "url": "https://wishmo.ai" },
+  "homepage": "https://wishmo.ai",
+  "repository": "https://github.com/tapcanvas/wishmo-plugin",
+  "license": "MIT",
+  "keywords": ["wishmo", "app builder", "small apps"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Wishmo",
+    "shortDescription": "Build your Wishmo Projects",
+    "longDescription": "Wishmo is an app where people use and share small apps, called Projects. Say in Wishmo what you want, choose ChatGPT as the builder, and open the request here. ChatGPT gets the request and the files of that one Project. It writes the code, has Wishmo check it, and puts the version in. You see each step in Wishmo, you can stop it there at any time, and you can go back to the version before.",
+    "developerName": "TapCanvas Labs, Inc.",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://wishmo.ai",
+    "supportURL": "https://wishmo.ai/support",
+    "privacyPolicyURL": "https://wishmo.ai/privacy-policy",
+    "termsOfServiceURL": "https://wishmo.ai/terms-of-service",
+    "defaultPrompt": ["Open my Wishmo hand-off and build it", "Go on with the Project I handed over in Wishmo"],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

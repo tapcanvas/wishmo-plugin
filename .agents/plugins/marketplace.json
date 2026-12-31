@@ -1,0 +1,12 @@
+{
+  "name": "wishmo",
+  "interface": { "displayName": "Wishmo" },
+  "plugins": [
+    {
+      "name": "wishmo",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

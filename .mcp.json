@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wishmo": {
+      "type": "http",
+      "url": "https://api.wishmo.ai/mcp/plugin"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "wishmo",
+  "displayName": "Wishmo",
+  "version": "1.0.0",
+  "description": "Build and change your Wishmo Projects with your own Claude. Hand a Project over in Wishmo, and Claude writes it, checks it and puts it in.",
+  "author": { "name": "TapCanvas Labs, Inc.", "url": "https://wishmo.ai" },
+  "homepage": "https://wishmo.ai",
+  "repository": "https://github.com/tapcanvas/wishmo-plugin",
+  "license": "MIT",
+  "keywords": ["wishmo", "app builder", "small apps"],
+  "icon": "./assets/logo.png",
+  "supportUrl": "https://wishmo.ai/support",
+  "privacyPolicyUrl": "https://wishmo.ai/privacy-policy",
+  "termsOfServiceUrl": "https://wishmo.ai/terms-of-service"
+}
