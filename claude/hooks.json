@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__plugin_wishmo_wishmo__finish_task",
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:wishmo:wishmo",
+            "tool": "finish_task",
+            "input": {
+              "code": "${tool_input.code}",
+              "model": "${model}",
+              "effort": "${effort.level}"
+            },
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

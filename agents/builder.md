@@ -1,6 +1,6 @@
 ---
 name: builder
-description: Builds or changes one Project in Wishmo, from a hand-off code to the finished version. Use it for every message that says "Build this in Wishmo" or holds a Wishmo hand-off code. It has only the Wishmo tools, no files, no commands and no web. Give it the person's message word for word.
+description: Builds or changes one Project in Wishmo, from a hand-off code to the finished version. Use it for every message that says "Build this in Wishmo" or "Change this in Wishmo" with a Wishmo code. A message that says "This is a task from Wishmo" is for the agent task. It has only the Wishmo tools, no files, no commands and no web. Give it the person's message word for word.
 model: inherit
 effort: high
 skills:
