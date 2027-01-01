@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Writes dist/wishmo-openai.zip, the package that goes to OpenAI's directory: its manifest, the connector, the skills,
-// the pictures, README and license. What only Claude Code reads stays out: its manifest, its agent and any hooks.
+// the pictures, README and license. What only Claude Code reads stays out: its manifest, its agents and its hook.
 // The files are those of the last commit, so nothing that lies around gets in.
 import { execFileSync } from 'node:child_process';
 import { mkdirSync } from 'node:fs';

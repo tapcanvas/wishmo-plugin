@@ -1,6 +1,6 @@
 ---
 name: build-in-wishmo
-description: Build or change a Project in Wishmo with the Wishmo tools. Use it when a message says "Build this in Wishmo", "Change this in Wishmo" or "Use the Wishmo tools", holds a hand-off code such as K7Q-4MP, or when the person asks to go on with something they handed over in Wishmo.
+description: Build or change a Project in Wishmo with the Wishmo tools. Use it when a message says "Build this in Wishmo", "Change this in Wishmo" or "Use the Wishmo tools", holds a hand-off code such as K7Q-4MP, or when the person asks to go on with a Project they handed over in Wishmo. Not for a message that says "This is a task from Wishmo".
 ---
 
 # Build in Wishmo

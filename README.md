@@ -2,7 +2,7 @@
 
 > **Not open yet.** Wishmo doesn't take connections from this plugin so far. This line goes when it does.
 
-[Wishmo](https://wishmo.ai) is an app where people use and share small apps, called Projects. With this plugin your own Claude or ChatGPT builds and changes your Projects. It uses your plan there.
+[Wishmo](https://wishmo.ai) is an app where people use and share small apps, called Projects. With this plugin your own Claude or ChatGPT builds and changes your Projects, and does tasks that a Project hands you. It uses your plan there.
 
 ## How it works
 
@@ -12,6 +12,8 @@
 4. You use it in Wishmo, on the web or on your iPhone.
 
 You see every step in Wishmo. You can stop the work there at any time, and you can go back to the version before.
+
+A Project can also hand you a task, such as sorting a list. Wishmo shows you all that goes out before you open it in Claude or ChatGPT, and the answer goes back into the Project.
 
 ## Install
 
@@ -45,7 +47,9 @@ codex mcp login wishmo
 
 ## What the other app gets
 
-It gets what you hand over, for one Project at a time: your request, the build notes, the files you attached for it, the code of that Project and pictures of its first screen. It does not get your chats, what is saved in the Project, or your other Projects.
+For building, it gets what you hand over, for one Project at a time: your request, the build notes, the files you attached for it, the code of that Project and pictures of its first screen. It does not get your chats, what is saved in the Project, or your other Projects.
+
+For a task, it gets the task's text, its data and its files, as Wishmo showed them to you, and nothing else of the Project.
 
 This goes to Anthropic or OpenAI under your own terms with that company. See Wishmo's [privacy policy](https://wishmo.ai/privacy-policy) and [terms](https://wishmo.ai/terms-of-service).
 
@@ -57,10 +61,13 @@ A code works only in your own account and only until the work has ended. To end 
 |---|---|
 | `.mcp.json` | The one connector: Wishmo's tools for a Project that you handed over |
 | `skills/build-in-wishmo` | How the work goes, and its rules |
+| `skills/do-a-wishmo-task` | How a task is done |
 | `agents/builder.md` | For Claude Code: an agent that has only Wishmo's tools. It opens no files, runs no commands and reads no web pages |
+| `agents/task.md` | The same for a task, with only the three tools that a task needs |
+| `claude/hooks.json` | For Claude Code: when a task is answered, Claude Code tells Wishmo the task's code, the name of the model and its effort, so that you see in Wishmo what did it. It sends nothing else |
 | `.claude-plugin`, `.codex-plugin`, `.agents` | What each app reads first |
 
-The plugin runs no code on your computer and has no hooks.
+The plugin runs no code on your computer. Its one hook is a call of Wishmo's own tool.
 
 ## Work on the plugin
 
