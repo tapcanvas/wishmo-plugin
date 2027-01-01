@@ -36,7 +36,7 @@ codex plugin add wishmo@wishmo
 codex mcp login wishmo
 ```
 
-**ChatGPT, on the web:** you need Plus or Pro. In a Business workspace, only admins and owners can add it.
+**ChatGPT, on the web:** in a Business workspace, only admins and owners can add it.
 
 1. Open [chatgpt.com/plugins](https://chatgpt.com/plugins), select the plus button, then "Add custom MCP server".
 2. Enter the name `Wishmo`. Under "Connection", enter the address `https://api.wishmo.ai/mcp/plugin`. For the authentication, choose OAuth.
